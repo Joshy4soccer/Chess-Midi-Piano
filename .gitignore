@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Chrome debug profile -- contains login cookies/session data, never commit this
+chrome-debug-profile/
+C:/chrome-debug-profile/
+
+# Playwright browser binaries (large, downloaded automatically on setup)
+playwright/
+
+# Test output / logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
